@@ -63,7 +63,7 @@ body = f'''  <section class="hero">
     <div class="videobox"><video autoplay muted loop playsinline preload="metadata" poster="img/ui/chop.png?v={VER}" aria-label="Chop plugin UI: a green chomper mascot biting on the beat while the knobs move"><source src="https://video.sebastianmacan.com/img/video/chop_ui_loop.mp4?v={VER}" type="video/mp4"></video></div>
     <div class="cta">
       <a class="dl" href="{MAC}" data-mac="{MAC}" data-win="{WIN}">Download Chop Free</a>
-      <div class="meta">v{VER} &middot; VST3 + AU effect &middot; macOS + Windows &middot; 100% free</div>
+      <div class="meta">v{VER} &middot; VST3 + AU effect &middot; macOS + Windows</div>
     </div>
   </section>
 

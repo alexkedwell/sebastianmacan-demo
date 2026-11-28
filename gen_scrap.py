@@ -57,7 +57,7 @@ for root in ("site", "demo-site"):
     <div class="cta">
       <a class="dl" href="{MAC}">Download Scrap Free &middot; macOS</a>
       <a class="dl dl-win" href="{WIN}">Download Scrap Free &middot; Windows</a>
-      <div class="meta">v{VER} &middot; VST3 + AU effect &middot; macOS + Windows &middot; 100% free</div>
+      <div class="meta">v{VER} &middot; VST3 + AU effect &middot; macOS + Windows</div>
     </div>
   </section>
 
