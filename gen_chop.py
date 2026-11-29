@@ -70,9 +70,6 @@ body = f'''  <section class="hero">
   <h2>What Chop does</h2>
   <p>Drop it on a pad, a vocal, a guitar loop, a whole bus. Chop opens and closes on the beat so the sound turns into a rhythm. Six rates from quarter notes to 1/32s with triplets, five patterns from straight to gallop to random, and a LENGTH knob that decides how much of every step you hear. SHAPE goes from a soft pluck to a hard gate. SWING and HUMANIZE keep it from sounding like a machine.</p>
 
-  <h2>Same family as Smear, Stutter and Twitch</h2>
-  <p>Chop shares its panel, its chomper and its engine with the three $15 boxes. Each one does one thing; this one happens to be free. Nothing held back.</p>
-
   <h2>Six knobs, one groove</h2>
   <div class="bot"><b>RATE.</b> 1/4, 1/8, 1/8T, 1/16, 1/16T, 1/32. Locked to your DAW tempo.</div>
   <div class="bot"><b>PATTERN.</b> STRAIGHT, OFFBEAT, 3-3-2, GALLOP, RANDOM. Which steps open.</div>
