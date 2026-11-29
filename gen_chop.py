@@ -85,7 +85,7 @@ body = f'''  <section class="hero">
 
   <h2>Make it yours</h2>
   <div class="knob"><b>THE CHOMPER.</b> The green face is the readout. It bites every time the gate opens, so you see the pattern before you hear it.</div>
-  <div class="knob"><b>MIX and OUT.</b> Blend the chopped signal with the dry one, trim the result. BYPASS pill in the header for an honest A/B.</div>
+  <div class="knob"><b>MIX and OUT.</b> Blend the chopped signal with the dry one, trim the result. BYPASS button in the header for an honest A/B.</div>
   <div class="knob"><b>PRESETS.</b> 11 to start: Init, Nibble, Machine Gun, Gentle Hiccup, Gallop, Chomp, Triplet Bite, Swing Snack, Three Three Two, Offbeat Munch and Feral. Save unlimited of your own.</div>
   <div class="knob"><b>INIT ANY KNOB.</b> Right-click or Cmd-click a knob to send it home.</div>
 

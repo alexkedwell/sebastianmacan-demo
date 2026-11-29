@@ -40,9 +40,9 @@ def build(slug, name, kind, tag, g1, g2, glow, desc_meta, what, steps, knobs, pr
     h = re.sub(r"<p>Automate WOBBLE.*?</p>", f"<p>{protip}</p>", h, flags=re.S)
     # FAQ: swap first Q (concept) both in JSON-LD and visible; genericize the rest
     h = h.replace('"name": "What is a wobble effect?"', f'"name": "{faq1_q}"')
-    h = h.replace('"text": "It moves the sound in rhythm, volume, filter and pitch wiggling together, so static sounds start to bounce and breathe. Classic for wobble bass in dubstep and house, but Jelly makes pads, keys and even vocals jiggle in time with your track."',
+    h = h.replace('"text": "It moves the sound in rhythm, volume, filter and pitch, wiggling together, so static sounds start to bounce and breathe. Classic for wobble bass in dubstep and house, but Jelly makes pads, keys and even vocals jiggle in time with your track."',
                   f'"text": "{faq1_a}"')
-    h = h.replace("<b>What is a wobble effect?</b> It moves the sound in rhythm, volume, filter and pitch wiggling together, so static sounds start to bounce and breathe. Classic for wobble bass in dubstep and house, but Jelly makes pads, keys and even vocals jiggle in time with your track.",
+    h = h.replace("<b>What is a wobble effect?</b> It moves the sound in rhythm, volume, filter and pitch, wiggling together, so static sounds start to bounce and breathe. Classic for wobble bass in dubstep and house, but Jelly makes pads, keys and even vocals jiggle in time with your track.",
                   f"<b>{faq1_q}</b> {faq1_a}")
     for a, b in [("Is Jelly really free?", f"Is {name} really free?"),
                  ("What DAWs does Jelly work in?", f"What DAWs does {name} work in?"),

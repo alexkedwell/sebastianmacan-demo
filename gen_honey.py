@@ -64,7 +64,7 @@ body = '''  <section class="hero">
   </section>
 
   <h2>What Honey does</h2>
-  <p>Honey is what happens to your chords when they get printed to good tape. It is built on real tape physics: the record and playback emphasis curves, magnetic hysteresis, gentle tape compression, head bump, high-frequency loss, wow and flutter and hiss, all modelled instead of faked. The result is not distortion. It is smoothness. Digital edges round off, sustains glue together, and pads sit back in the mix like they belong there.</p>
+  <p>Honey is what happens to your chords when they get printed to good tape. It is built on real tape physics: the record and playback emphasis curves, magnetic hysteresis, gentle tape compression, head bump, high-frequency loss, wow and flutter and hiss, all modeled instead of faked. The result is not distortion. It is smoothness. Digital edges round off, sustains glue together, and pads sit back in the mix like they belong there.</p>
 
   <h2>Get started in 3 steps</h2>
   <div class="step"><b>1. Put Honey on your chords.</b> Keys, pads, guitars, melodies, vocals. It is warmer than dry with nothing touched.</div>

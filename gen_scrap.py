@@ -79,7 +79,7 @@ for root in ("site", "demo-site"):
 
   <h2>Make it yours</h2>
   <div class="knob"><b>THE ROBOT.</b> The rusty face is the readout. It tears and ghosts every time a slice fires, so you see the glitch before you hear it.</div>
-  <div class="knob"><b>MIX and OUT.</b> Blend the glitch with the dry signal, trim the result. BYPASS pill in the header for an honest A/B.</div>
+  <div class="knob"><b>MIX and OUT.</b> Blend the glitch with the dry signal, trim the result. BYPASS button in the header for an honest A/B.</div>
   <div class="knob"><b>PRESETS.</b> 9 to start: Init, Light Rust, Machine Jam, Backmasker, Octave Gremlin, Stutter Storm, Chrome Teeth, Airy Sputter and Total Meltdown. Save unlimited of your own.</div>
   <div class="knob"><b>INIT ANY KNOB.</b> Right-click or Cmd-click a knob to send it home.</div>
   <div class="knob"><b>Window size.</b> Drag the corner grip to resize the whole plugin; your DAW remembers it.</div>

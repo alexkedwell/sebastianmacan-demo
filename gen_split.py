@@ -2,7 +2,7 @@
 # RETIRED (Nov 10 2026): its copy is out of date. Running it would overwrite smear.html / stutter.html / twitch.html with an old version. Edit the html directly.
 raise SystemExit("gen_split.py is retired - edit the html directly")
 """Generate smear.html / stutter.html / twitch.html (the Gremlin split, Nov 9 2026) from the house template gremlin.html.
-Run from ~/sebastianmacan/site. Idempotent. Modelled on gen_taffy.py. Presets lists come from each plugin's factoryPresetOrder()."""
+Run from ~/sebastianmacan/site. Idempotent. Modeled on gen_taffy.py. Presets lists come from each plugin's factoryPresetOrder()."""
 import re, os, sys
 S = os.path.dirname(os.path.abspath(__file__))
 
@@ -115,7 +115,7 @@ P["smear"] = dict(slug="smear", NAME="Smear", ver="1.0.0", g1="#9a6bff", g2="#44
     steps=[("Put Smear on something.", "A drum loop, a chord stab, a vocal phrase. It opens on Init, already wet."),
            ("Turn WASH and DECAY up.", "The sound starts to pour out behind itself. Stop where it still feels like your track."),
            ("Hit FREEZE at the right moment.", "The tail hangs. Automate it on a transition and let it go on the drop.")],
-    yours=[("MIX and OUT", "Blend the cloud with the dry sound, trim the result. BYPASS pill in the header for an honest A/B."),
+    yours=[("MIX and OUT", "Blend the cloud with the dry sound, trim the result. BYPASS button in the header for an honest A/B."),
            ("ON pill", "The switch in the panel corner. Off dims the box and passes the dry signal, same as inside the mangler."),
            ("INIT ANY KNOB", "Right-click or Cmd-click a knob to send it home."),
            ("Window size", "Opens compact. Drag the corner grip to make it as big as you like; your DAW remembers it.")],
@@ -133,7 +133,7 @@ P["stutter"] = dict(slug="stutter", NAME="Stutter", ver="2.0.0", g1="#ff2ea6", g
     kind="Beat Repeat", tagline="Trips over your beat.",
     aria="Stutter plugin UI: a purple jittering creature next to a patch bay while AMOUNT and PITCH sweep",
     what="Stutter grabs a slice of whatever is playing and fires it again. Not on every beat: AMOUNT is the dice, the chance that a repeat happens on each step of the grid. RATE picks the grid from whole bars down to 1/32, or FREE in milliseconds with no transport at all. REPEATS, RAMP and REVERSE shape the burst, PITCH moves every repeat up to an octave either way, and TAPE, SCATTER, SHAPE, FILTER, WIDTH and GLIDE turn one repeat into a trick. HOLD freezes the buffer while you lean on it.",
-    why_h="Jitter and the patch bay", why="The purple creature is Jitter. It twitches with every repeat. Next to it is the patch bay: HOLD plugs the dangling cable into the free socket, and you can click any cable to grey it out. The cables are toys. Nothing breaks if you play with them.",
+    why_h="Jitter and the patch bay", why="The purple creature is Jitter. It twitches with every repeat. Next to it is the patch bay: HOLD plugs the dangling cable into the free socket, and you can click any cable to gray it out. The cables are toys. Nothing breaks if you play with them.",
     knobs_h="Sixteen controls, one grid",
     knobs=[("AMOUNT", "The chance a repeat fires on each step. 0% is silence from the engine, 100% is every step."),
            ("RATE and FREE", "Slice size, 1/1 down to 1/32. Pick FREE and the clock runs off the FREE knob, 10 to 2000 ms, transport stopped or not."),
@@ -150,7 +150,7 @@ P["stutter"] = dict(slug="stutter", NAME="Stutter", ver="2.0.0", g1="#ff2ea6", g
     steps=[("Put Stutter on a loop.", "Drums are the classic. It opens on Init at 1/8, so you hear it working immediately."),
            ("Set AMOUNT.", "A quarter turn is a fill every few bars. Full is a machine gun."),
            ("Add one trick.", "REVERSE for rewinds, PITCH up an octave for the chipmunk, TAPE for stops, SCATTER for chaos. Then save it.")],
-    yours=[("MIX and OUT", "Blend the repeats with the dry loop, trim the result. BYPASS pill in the header for an honest A/B."),
+    yours=[("MIX and OUT", "Blend the repeats with the dry loop, trim the result. BYPASS button in the header for an honest A/B."),
            ("ON and REPEAT pills", "ON dims the box and passes dry. REPEAT is the classic engine; switch it off and TAPE, SCATTER, REVERSE, PITCH and FILTER act on the live signal per step instead."),
            ("INIT ANY KNOB", "Right-click or Cmd-click a knob to send it home."),
            ("Window size", "Opens compact. Drag the corner grip to make it as big as you like; your DAW remembers it.")],
@@ -185,7 +185,7 @@ P["twitch"] = dict(slug="twitch", NAME="Twitch", ver="1.0.0", g1="#3cdcff", g2="
     steps=[("Put Twitch on a loop.", "Drums or a chord loop. It opens on Init with everything at zero, so it passes clean."),
            ("Turn up one knob.", "GATE at half is a trance gate. CRUSH at half is a broken radio. WARP left is a tape stop on every step."),
            ("Draw on the pad.", "Drag across it, set MODE to TIME, turn SKETCH up. Right-click clears it.")],
-    yours=[("MIX and OUT", "Blend the rack with the dry signal, trim the result. BYPASS pill in the header for an honest A/B."),
+    yours=[("MIX and OUT", "Blend the rack with the dry signal, trim the result. BYPASS button in the header for an honest A/B."),
            ("ON pill", "The switch in the panel corner. Off dims the box and passes dry."),
            ("INIT ANY KNOB", "Right-click or Cmd-click a knob to send it home."),
            ("Window size", "Opens compact. Drag the corner grip to make it as big as you like; your DAW remembers it.")],
