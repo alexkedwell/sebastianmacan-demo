@@ -88,7 +88,7 @@ def page(b):
                    f'<span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="{cid}">Buy Now</span></div>')
     if b.get("big_dl"):
         label, href = b["big_dl"]
-        big = f'<div class="cta"><a class="dl" href="{href}">{label}</a>{cartrow}<div class="meta">One zip, everything inside. Download once, unzip, done.</div></div>'
+        big = f'<div class="cta end"><a class="dl" href="{href}">{label}</a>{cartrow}<div class="meta">One zip, everything inside. Download once, unzip, done.</div></div>'
         hero_dl = f'<div class="cta" style="margin-top:22px;"><a class="dl" href="{href}">{label}</a>{cartrow}</div>'
     n_items = len(b["items"])
     return f'''<!DOCTYPE html>
@@ -149,6 +149,8 @@ def page(b):
   .idl {{ font-size:14px; padding:10px 22px; }}
   .cta {{ text-align:center; margin:34px 0 8px; }}
   .cta .dl {{ font-size:17px; padding:16px 44px; }}
+  .cta.end .cartrow {{ margin-top:18px; }}
+  .cta.end .cartrow + .meta {{ margin-top:16px; }}
   .mathbox {{ background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 24px; margin:30px 0 8px; text-align:center; }}
   .mathbox b {{ color:var(--txt); }}
   footer {{ border-top:1px solid var(--line); margin-top:72px; padding:32px 0 48px; color:var(--dim); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }}
