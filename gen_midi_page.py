@@ -44,7 +44,7 @@ PACKS = [
     {"id": "phrygian", "name": "PHRYGIAN MODE 48", "kind": "Modal Series", "n": "48 .mid files",
      "g1": "#ff3d5a", "g2": "#8b0000",
      "tag": "Dark Spanish menace. Villain energy.",
-     "desc": "48 progressions with the flat-2 knife edge: dark Techno, Trap and Trance menace, Flamenco fire. The mode you reach for when a track needs a threat.",
+     "desc": "48 progressions with the flat-2 knife edge: dark Techno, Trap and Trance menace, Flamenco fire. The mode you reach for when a track needs to sound dangerous.",
      "inside": ["48 progressions built on the flat-2 color", "All keys covered", "Techno, Trap and Cinematic tension"],
      "dl": "downloads/PhrygianMode48-SebastianMacan.zip", "yt": ""},
     {"id": "lydian", "name": "LYDIAN MODE 48", "kind": "Modal Series", "n": "48 .mid files",
@@ -68,7 +68,7 @@ PACKS = [
     {"id": "locrian", "name": "LOCRIAN MODE 48", "kind": "Modal Series", "n": "48 .mid files",
      "g1": "#e8e8f0", "g2": "#6b21a8",
      "tag": "The forbidden mode. Almost nobody writes in it. We did.",
-     "desc": "48 progressions in the mode theory teachers warn you about. Unstable, unresolved, unforgettable. Army of Me, YYZ, you next.",
+     "desc": "48 progressions in the mode theory teachers warn you about. Unstable, unresolved, unforgettable.",
      "inside": ["48 progressions taming the diminished tonic", "All keys covered"],
      "dl": "downloads/LocrianMode48-SebastianMacan.zip", "yt": ""},
     {"id": "allmodes", "name": "ALL 7 MODES 336", "kind": "Modal Series Bundle", "n": "336 .mid files",
@@ -211,7 +211,7 @@ html = f'''<!DOCTYPE html>
 {sections}
 
   <div class="megabar">
-    <h2>WANT ALL OF IT?</h2>
+    <h2>WANT EVERY MIDI PACK?</h2>
     <p>The MIDI Mega Basket packs all 3 chord packs and all 7 mode packs, 1316 progressions, into one download.</p>
     <a class="dl" href="downloads/MIDIMega1316-SebastianMacan.zip">Download all 1316</a>
     <div class="cartrow" style="justify-content:center;"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="midimega">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="midimega">Buy Now</span></div>

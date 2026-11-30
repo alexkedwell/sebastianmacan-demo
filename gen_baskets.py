@@ -177,7 +177,7 @@ def page(b):
   </section>
 
   <h2>What's in the basket</h2>
-  <p class="sub">{b["desc"]} Every item below is yours to grab one by one, or take the whole basket in a single zip.</p>
+  <p class="sub">{b["desc"]} Every item below is sold on its own too, or take the whole basket at once.</p>
 {rows}
 
   {big}
