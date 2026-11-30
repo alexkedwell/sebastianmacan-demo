@@ -7,7 +7,7 @@ s = re.sub(r'<meta name="description" content="[^"]*">',
 s = s.replace("--g1:#ff5ca8; --g2:#8b5cf6;", "--g1:#60a5fa; --g2:#ff5ca8;")
 s = s.replace("<h1>MIDI MEGA BASKET</h1>", "<h1>CHORD BASKET</h1>")
 s = s.replace('<p class="tag">4796 progressions. The complete harmonic arsenal.</p>',
-              '<p class="tag">Chordsmith plus every MIDI pack we make. All the chords, ever.</p>')
+              '<p class="tag">Chordsmith plus every MIDI pack we make.</p>')
 s = s.replace('src="img/bundles/midi_mega_bundle.png" alt="MIDI MEGA BASKET basket art"',
               'src="img/bundles/chord_bundle.png" alt="CHORD BASKET basket art"')
 s = s.replace('<div class="pricebar"><span class="big">$49</span></div>', '<div class="pricebar"><span class="big">$69</span></div>')
