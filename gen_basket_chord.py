@@ -3,20 +3,20 @@ import re
 s = open("basket-midi.html").read()
 s = s.replace("<title>Midi Mega Basket | Sebastian Macan</title>", "<title>Chord Basket | Sebastian Macan</title>")
 s = re.sub(r'<meta name="description" content="[^"]*">',
-  '<meta name="description" content="Chordsmith plus every MIDI pack we make. The chord generator plugin, Hitmaker Chords, Tears, Club, Soul and all 7 mode packs. 4796 progressions and the machine that writes the next one.">', s)
+  '<meta name="description" content="Chordsmith plus every MIDI pack we make. The chord generator plugin, Hitmaker Chords, Tears, Club, Soul and all 7 mode packs. 4,796 progressions and the machine that writes the next one.">', s)
 s = s.replace("--g1:#ff5ca8; --g2:#8b5cf6;", "--g1:#60a5fa; --g2:#ff5ca8;")
 s = s.replace("<h1>MIDI MEGA BASKET</h1>", "<h1>CHORD BASKET</h1>")
-s = s.replace('<p class="tag">4796 progressions. The complete harmonic arsenal.</p>',
+s = s.replace('<p class="tag">4,796 progressions. The complete harmonic arsenal.</p>',
               '<p class="tag">Chordsmith plus every MIDI pack we make. All the chords, ever.</p>')
 s = s.replace('src="img/bundles/midi_mega_bundle.png" alt="MIDI MEGA BASKET basket art"',
               'src="img/bundles/chord_bundle.png" alt="CHORD BASKET basket art"')
 s = s.replace('<div class="pricebar"><span class="big">$49</span></div>', '<div class="pricebar"><span class="big">$69</span></div>')
-s = s.replace('<div class="meta">11 packs · 4796 MIDI files · any DAW</div>',
-              '<div class="meta">1 plugin + 11 packs · 4796 MIDI files · VST3 + AU · macOS + Windows · any DAW</div>')
+s = s.replace('<div class="meta">11 packs · 4,796 MIDI files · any DAW</div>',
+              '<div class="meta">1 plugin + 11 packs · 4,796 MIDI files · VST3 + AU · macOS + Windows · any DAW</div>')
 s = s.replace('data-cart-buy="midimega">Buy MIDI Mega Basket &middot; $49</span>', 'data-cart-buy="chordbasket">Buy Chord Basket &middot; $69</span>')
 s = s.replace('data-cart-add="midimega"', 'data-cart-add="chordbasket"').replace('data-cart-buy="midimega"', 'data-cart-buy="chordbasket"')
 s = re.sub(r'<p class="sub">Every MIDI pack we make:.*?</p>',
-  '<p class="sub">Chordsmith writes chords and melodies for you in any genre, key and mode, then you drag them straight into your DAW. The MIDI packs are 4796 finished progressions ready to drop in. Together they are the whole chord side of the store. Every item below is sold on its own too, or take the whole basket at once.</p>', s, flags=re.S)
+  '<p class="sub">Chordsmith writes chords and melodies for you in any genre, key and mode, then you drag them straight into your DAW. The MIDI packs are 4,796 finished progressions ready to drop in. Together they are the whole chord side of the store. Every item below is sold on its own too, or take the whole basket at once.</p>', s, flags=re.S)
 row = '''    <div class="item">
       <div class="iinfo">
         <div class="ikind">Chord &amp; Melody Generator</div>
