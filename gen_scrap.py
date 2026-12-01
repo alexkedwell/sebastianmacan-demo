@@ -11,6 +11,9 @@ for root in ("site", "demo-site"):
     h = re.sub(r"--g1:#8fd62a; --g2:#d4ff5a;", "--g1:#ff7a2e; --g2:#ffb347;", h)
     h = re.sub(r"rgba\(143,214,42,(\.\d+)\)", r"rgba(255,122,46,\1)", h)
     assert "--g1:#ff7a2e" in h and "143,214,42" not in h
+    # Dec 1 2026 (Alex): no orange tint over the video cover; neutral dark vignette like Stutter
+    _t = "radial-gradient(ellipse at center, rgba(255,122,46,.05), rgba(255,122,46,.45))"
+    if _t in h: h = h.replace(_t, "radial-gradient(ellipse at center, rgba(0,0,0,.05), rgba(0,0,0,.45))")
     h = h.replace("<title>Chop | Free Rhythm Chopper VST3/AU Plugin</title>",
                   "<title>Scrap | Free Glitch Repeater VST3/AU Plugin</title>")
     h = re.sub(r'<meta name="description" content="[^"]*">',
