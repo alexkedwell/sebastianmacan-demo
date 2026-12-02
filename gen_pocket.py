@@ -54,7 +54,7 @@ body = '''  <section class="hero">
     <h1>POCKET</h1>
     <p class="tag">Puts your snare in the mix instead of on top of it.</p>
     <div class="videobox"><video autoplay muted loop playsinline preload="metadata" poster="img/ui/pocket.png?v=1.1.7" aria-label="Pocket plugin UI: a little snare walking down a field path as the DEPTH knob turns"><source src="https://video.sebastianmacan.com/img/video/pocket_ui_loop.mp4?v=1.1.7" type="video/mp4"></video></div>
-    <div class="cta">
+    <div class="cta" data-no-chip>
       <span class="dl buy" role="button" tabindex="0" data-cart-buy="pocket">Buy Pocket &middot; $15</span>
       <div class="meta">v1.0.0 &middot; VST3 + AU effect &middot; macOS + Windows</div>
     </div>
@@ -98,6 +98,8 @@ body = '''  <section class="hero">
     <span class="dl buy" role="button" tabindex="0" data-cart-buy="pocket">Buy Pocket &middot; $15</span>
     <div class="meta">Email required &middot; instant download</div>
   </div>
+
+  <div data-basket-ad="img/bundles/studio_bundle.png?v=9" data-basket-ad-look="lean" style="--a1:#f5a623;--a2:#60a5fa"></div>
 
 '''
 h = h[:body_start] + body + h[body_end:]

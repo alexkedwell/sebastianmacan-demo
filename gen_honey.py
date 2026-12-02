@@ -57,7 +57,7 @@ body = '''  <section class="hero">
       <span class="face on" data-face="cassette">CASSETTE</span><span class="face" data-face="studio">STUDIO</span><span class="face" data-face="walkman">WALKMAN</span>
     </div>
     <div class="videobox"><img id="honeyface" src="img/ui/honey_cassette.png?v=1.0.0" alt="Honey tape plugin, cassette face" width="1800" height="1160"></div>
-    <div class="cta">
+    <div class="cta" data-no-chip>
       <span class="dl buy" role="button" tabindex="0" data-cart-buy="honey">Buy Honey &middot; $15</span>
       <div class="meta">v1.0.0 &middot; VST3 + AU effect &middot; macOS + Windows</div>
     </div>
@@ -97,6 +97,8 @@ body = '''  <section class="hero">
     <span class="dl buy" role="button" tabindex="0" data-cart-buy="honey">Buy Honey &middot; $15</span>
     <div class="meta">Email required &middot; instant download</div>
   </div>
+
+  <div data-basket-ad="img/bundles/lofi_bundle.png?v=6" data-basket-ad-look="lean" style="--a1:#f5a623;--a2:#2bb59a"></div>
 
 '''
 h = h[:body_start] + body + h[body_end:]
