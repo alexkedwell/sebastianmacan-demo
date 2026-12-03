@@ -53,7 +53,7 @@ foot = honey[honey.index('  <footer>'): honey.index('  </footer>')]
 h = h[:h.index('  <footer>')] + foot + h[h.index('  </footer>'):]
 cartv = re.search(r'js/cart\.js\?v=(\w+)', honey).group(1)
 h = rep(h, '<script src="js/email-gate.js?v=toy1" defer></script>\n',
-        f'<script src="js/cart.js?v={cartv}" defer></script>\n<script src="js/email-gate.js?v={cartv}" defer></script>\n<script src="js/loops.js?v=7" defer></script>\n')
+        f'<script src="js/cart.js?v={cartv}" defer></script>\n<script src="js/email-gate.js?v={cartv}" defer></script>\n<script src="js/loops.js?v=8" defer></script>\n')
 assert '\u2014' not in h and '\u2013' not in h and 'Free' not in h.replace('Freeze', '').replace('FREEZE', '') and 'downloads/Ghost' not in h, 'page check'
 ld = re.search(r'<script type="application/ld\+json">(.*?)</script>', h, re.S).group(1); json.loads(ld)
 assert h.count('<div') == h.count('</div>') and h.count('<section') == h.count('</section>') and h.count('data-cart-buy="ghost"') == 2
