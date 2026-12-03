@@ -60,7 +60,7 @@ for b in BASKETS:
     s = s.replace('<div class="meta">2 plugins · VST3 + AU · macOS</div>', f'<div class="meta">{b["meta"]}</div>')
     s = s.replace('data-cart-buy="lofibasket">Buy Lofi Basket &middot; $30</span>', f'data-cart-buy="{b["cid"]}">Buy {b["name"]} &middot; ${b["price"]}</span>')
     s = s.replace('data-cart-add="lofibasket"', f'data-cart-add="{b["cid"]}"').replace('data-cart-buy="lofibasket"', f'data-cart-buy="{b["cid"]}"')
-    s = re.sub(r'<p class="sub">.*?</p>', f'<p class="sub">{b["desc"]} Every item below is sold on its own too, or take the whole basket at once.</p>', s, count=1, flags=re.S)
+    s = re.sub(r'<p class="sub">.*?</p>', f'<p class="sub">{b["desc"]} Every item below is sold on its own too.</p>', s, count=1, flags=re.S)
     # replace the item rows block
     start = s.index('    <div class="item">'); end = s.index('  <div class="cta">', start)
     s = s[:start] + "\n".join(row(k) for k in b["items"]) + "\n\n" + s[end:]
