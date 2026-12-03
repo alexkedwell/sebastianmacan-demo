@@ -225,7 +225,7 @@ html = f'''<!DOCTYPE html>
 </div>
 <script src="js/cart.js" defer></script>
 <script src="js/email-gate.js" defer></script>
-<script>document.querySelectorAll('[data-yr]').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
+<script>document.querySelectorAll('[data-yr]').forEach(function(e){{e.textContent=new Date().getFullYear();}});</script>
 </body>
 </html>'''
 
