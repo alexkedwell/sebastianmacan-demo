@@ -191,11 +191,12 @@ def page(b):
   </div>
 
   <footer>
-    <div>&copy; 2026 Aluetion, LLC &middot; Sebastian Macan</div>
+    <div>&copy; <span data-yr>2026</span> Aluetion, LLC &middot; Sebastian Macan</div>
     <div><a href="pricing.html">Pricing</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="refunds.html">Refunds</a> &middot; <a href="privacy.html">Privacy</a></div>
   </footer>
 </div>
 <script src="js/cart.js" defer></script>\n<script src="js/email-gate.js" defer></script>
+<script>document.querySelectorAll('[data-yr]').forEach(function(e){e.textContent=new Date().getFullYear();});</script>
 </body>
 </html>'''
 
