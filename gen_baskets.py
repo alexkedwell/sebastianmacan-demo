@@ -197,7 +197,7 @@ def page(b):
 </div>
 <script src="js/cart.js" defer></script>\n<script src="js/email-gate.js" defer></script>
 <script>document.querySelectorAll('[data-yr]').forEach(function(e){{e.textContent=new Date().getFullYear();}});</script>
-<script src="/js/back.js?v=4" defer></script>
+<script src="/js/back.js?v=5" defer></script>
 </body>
 </html>'''
 
