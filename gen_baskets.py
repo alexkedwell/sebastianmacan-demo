@@ -1,3 +1,5 @@
+# STALE since Dec 4 2026: the 7 mode packs and the All 7 Modes Basket are FREE downloads on the live pages (tools/modes_free_20261204.py).
+# This generator still writes them as paid. Do not run it over the live pages without carrying that change in.
 #!/usr/bin/env python3
 """Generate the 4 candy-basket bundle pages. Shared dark style, per-basket gradient.
 Each page: hero + basket art + contents list (every item with its own gated download)
