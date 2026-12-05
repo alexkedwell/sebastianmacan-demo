@@ -32,5 +32,7 @@
     function pause() { if (since) { shown += Date.now() - since; since = 0; send({ t: 'd', id: id, secs: Math.round(shown / 1000) }); } }
     document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') { if (!since) since = Date.now(); } else pause(); });
     window.addEventListener('pagehide', pause);
+    /* some browsers drop the last message when a page is left, so the time is also reported while the page is open */
+    [5, 15, 30, 60, 120, 300, 600].forEach(function (s) { setTimeout(function () { if (since) send({ t: 'd', id: id, secs: Math.round((shown + Date.now() - since) / 1000) }); }, s * 1000); });
   } catch (e) {}
 })();
