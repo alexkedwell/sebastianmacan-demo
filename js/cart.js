@@ -593,7 +593,7 @@
         try {
           if (PADDLE_ENV === 'sandbox') window.Paddle.Environment.set('sandbox');
           window.Paddle.Initialize({ token: PADDLE_CLIENT_TOKEN, eventCallback: onPaddleEvent,
-            checkout: { settings: { displayMode: 'overlay', theme: 'dark', locale: 'en' } } });
+            checkout: { settings: { displayMode: 'overlay', theme: 'dark', locale: 'en', showAddDiscounts: false } } });
           resolve(window.Paddle);
         } catch (e) { reject(e); }
       };
@@ -637,7 +637,7 @@
     loadPaddle().then(function (Paddle) {
       Paddle.Checkout.open({
         items: ids.map(function (id) { return { priceId: CATALOG[id].priceId, quantity: 1 }; }),
-        settings: { displayMode: 'overlay', theme: 'dark', locale: 'en' }
+        settings: { displayMode: 'overlay', theme: 'dark', locale: 'en', showAddDiscounts: false }
       });
     }).catch(function (e) {
       openDrawer();
