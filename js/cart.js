@@ -611,6 +611,7 @@
     var id = ev.data && (ev.data.transaction_id || ev.data.id);
     if (!/^txn_[a-z0-9]{26}$/.test(id || '')) return;
     claimed = true;
+    try { if (window.smCount) window.smCount('bought'); } catch (e) {}   // visit counter: a sale happened (no order details sent)
     save([]);
     try { render(); } catch (e) {}
     setTimeout(function () { window.location.href = 'https://dl.sebastianmacan.com/claim?txn=' + id; }, 1500);
