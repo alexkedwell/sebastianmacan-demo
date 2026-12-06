@@ -127,7 +127,56 @@
   .striped .mw-play { background-image:repeating-linear-gradient(135deg,rgba(0,0,0,0) 0 6px,rgba(0,0,0,.42) 6px 11px),linear-gradient(135deg,var(--g1),var(--g2)); }
   #locrian .mw-play svg, #ionian .mw-play svg, #soulchords .mw-play svg, #mixolydian .mw-play svg, #lydian .mw-play svg, #dorian .mw-play svg { fill:#0a0a0c; }
   /* packsounds:css:end */
-</style>
+/* modesfold:1 */
+  .modesin { margin-top:6px; }
+  .mi-h { font-size:11px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:var(--dim); text-align:center; }
+  .mi-panel { border:1px solid var(--line); background:var(--card); border-radius:18px; padding:20px 20px 18px; position:relative; }
+  .mi-panel h3 { font-size:26px; font-weight:900; letter-spacing:-.02em; line-height:1.05; background:linear-gradient(135deg,var(--g1),var(--g2)); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+  .mi-panel h3 em { font-style:normal; font-size:11px; letter-spacing:.14em; text-transform:uppercase; -webkit-text-fill-color:var(--dim); color:var(--dim); font-weight:700; margin-left:8px; }
+  .mi-tag { font-size:14.5px; font-weight:700; margin-top:4px; }
+  .mi-desc { color:var(--dim); font-size:13.5px; margin-top:6px; }
+  .mi-panel .vslot { margin-top:14px; border-radius:14px; }
+  .mi-panel.dark .mw-play svg { fill:#0a0a0c; }
+  .mi-tabs { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:14px 0 16px; }
+  .mi-tabs span { cursor:pointer; font-size:12px; font-weight:800; letter-spacing:.04em; padding:8px 14px; border-radius:999px; border:1px solid var(--line); color:var(--txt); background:var(--card); transition:transform .15s, border-color .15s; }
+  .mi-tabs span:hover { transform:translateY(-2px); border-color:var(--g1); }
+  .mi-tabs span.on { background:linear-gradient(135deg,var(--g1),var(--g2)); color:#0a0a0c; border-color:transparent; }
+  .tabs .mi-panel { display:none; } .tabs .mi-panel.on { display:block; }
+  #allmodes.wide { max-width:1080px; }
+  #allmodes.wide > .phead, #allmodes.wide > .pmedia, #allmodes.wide > .pinfo { max-width:720px; width:100%; margin-left:auto; margin-right:auto; }
+  .mi-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:16px; }
+  .mi-grid .mi-panel { padding:18px 16px 16px; } .mi-grid .mi-panel h3 { font-size:22px; } .mi-grid .mi-desc { display:none; }
+  .mi-grid .mi-tag { min-height:44px; font-size:13.5px; }
+  .mi-buy { grid-column:span 2; border:1px solid var(--line); border-radius:18px; padding:24px; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;
+    background:radial-gradient(120% 120% at 30% 20%, color-mix(in srgb, #ff3d5a 14%, #141418), #141418); }
+  .mi-buy h3 { font-size:34px; font-weight:900; letter-spacing:-.02em; background:linear-gradient(135deg,#ff3d5a,#39e6d0); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; }
+  .mi-buy p { color:var(--dim); font-size:14px; margin:6px 0 16px; }
+  @media (max-width:900px) { .mi-grid { grid-template-columns:1fr; } .mi-buy { grid-column:auto; } }
+  .mi-intro { color:var(--dim); font-size:14px; max-width:720px; margin:10px auto 0; text-align:center; }
+  .mi-songs { font-size:12px; color:var(--dim); font-style:italic; margin-top:6px; }
+  .mi-grid .mi-songs { min-height:36px; }
+  .mi-grid .mi-songs.solo { font-size:13px; margin-top:8px; min-height:40px; }
+  .mi-panel[id] { scroll-margin-top:16px; }
+  .mi-chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; min-height:56px; align-content:flex-start; }
+  .mi-chips span { font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px; border:1px solid color-mix(in srgb, var(--g1) 55%, transparent); color:var(--g1); }
+  .mi-more { display:none; } .mi-panel.open .mi-more { display:block; }
+  .mi-morebtn { display:inline-block; margin-top:10px; cursor:pointer; font-size:12px; font-weight:800; padding:6px 12px; border-radius:999px; border:1px solid var(--line); color:var(--dim); }
+  .mi-morebtn:hover { color:var(--txt); border-color:var(--g1); }
+  .mi-grid.d { grid-template-columns:repeat(4,1fr); gap:14px; }
+  .mi-grid.d .mi-panel { cursor:pointer; display:flex; flex-direction:column; transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+  .mi-grid.d .mi-panel:hover { transform:translateY(-4px); border-color:var(--g1); }
+  .mi-grid.d .mi-panel.on { border-color:var(--g1); box-shadow:0 10px 36px color-mix(in srgb, var(--g1) 22%, transparent); }
+  .mi-grid.d .mi-panel h3 { font-size:21px; } .mi-grid.d .mi-panel h3 em { display:block; margin:4px 0 0; }
+  .mi-grid.d .mi-tag { font-size:12.5px; min-height:56px; } .mi-grid.d .mi-songs { font-size:11.5px; }
+  .mi-grid.d .vslot { margin-top:10px; border-radius:10px; }
+  .mi-hear { margin-top:12px; text-align:center; font-size:12.5px; font-weight:800; padding:8px 12px; border-radius:999px; color:#0a0a0c; background:linear-gradient(135deg,var(--g1),var(--g2)); }
+  .mi-grid.d .mi-buy { grid-column:auto; padding:18px 14px; } .mi-grid.d .mi-buy h3 { font-size:24px; } .mi-grid.d .mi-buy .dl { padding:11px 16px; font-size:13px; }
+  .mi-drawer { grid-column:1 / -1; border:1px solid var(--line); background:var(--card); border-radius:18px; padding:6px 18px 18px; }
+  .mi-set { display:none; } .mi-set.on { display:block; } .mi-set.dark .mw-play svg { fill:#0a0a0c; }
+  .mi-rows { display:grid; grid-template-columns:1fr 1fr; gap:0 14px; }
+  @media (max-width:900px) { .mi-grid.d { grid-template-columns:1fr 1fr; } .mi-rows { grid-template-columns:1fr; } }
+  @media (max-width:560px) { .mi-grid.d { grid-template-columns:1fr; } .mi-grid.d .mi-tag, .mi-grid .mi-songs, .mi-chips { min-height:0; } }
+/* modesfold:1:end */</style>
 </head>
 <body>
 <div class="wrap">
@@ -150,14 +199,7 @@
       <a href="#clubchords" style="--g1:#e5e7eb;--g2:#9aa0a8;">CLUB CHORDS 240</a>
       <a href="#tears" style="--g1:#a855f7;--g2:#6d28d9;">TEARS 1,008</a>
       <a href="#soulchords" style="--g1:#ffd45c;--g2:#c8791c;">SOUL CHORDS 240</a>
-      <a href="#ionian" style="--g1:#c8ff4a;--g2:#22e5ff;">IONIAN MODE 48</a>
-      <a href="#dorian" style="--g1:#39e6d0;--g2:#4a90ff;">DORIAN MODE 48</a>
-      <a href="#phrygian" style="--g1:#ff3d5a;--g2:#8b0000;">PHRYGIAN MODE 48</a>
-      <a href="#lydian" style="--g1:#c084fc;--g2:#7dd8ff;">LYDIAN MODE 48</a>
-      <a href="#mixolydian" style="--g1:#ff8c42;--g2:#ffd84a;">MIXOLYDIAN MODE 48</a>
-      <a href="#aeolian" style="--g1:#7b8cff;--g2:#3d4a8f;">AEOLIAN MODE 48</a>
-      <a href="#locrian" style="--g1:#e8e8f0;--g2:#6b21a8;">LOCRIAN MODE 48</a>
-      <a href="#allmodes" style="--g1:#ff3d5a;--g2:#39e6d0;">ALL 7 MODES 336</a>
+<!-- modesfold:2 --><!-- modesfold:2:end -->      <a href="#allmodes" style="--g1:#ff3d5a;--g2:#39e6d0;">ALL 7 MODES 336</a>
     </div>
   </section>
 
@@ -319,265 +361,7 @@
     </div>
   </section>
 
-  <section class="pack flip" id="ionian" style="--g1:#c8ff4a;--g2:#22e5ff;">
-    <div class="phead">
-      <div class="kind">Modal Series</div>
-      <h2>IONIAN MODE 48</h2>
-    </div>
-    <div class="pmedia">
-      <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/ionian_poster.jpg?v=2"><source src="https://video.sebastianmacan.com/img/video/midi/ionian_demo.mp4?v=2" type="video/mp4"></video></div>
-      <div class="vcap">Real progressions straight from the pack, playing on loop</div>
-      <!-- packsounds:ionian -->
-      <div class="psounds">
-        <div class="ps-h">Hear it</div>
-        <div class="mw" data-src="audio/packs/ionian_c02.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Dreamers"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Dreamers</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/ionian_c03.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Sunday"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Sunday</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/ionian_c05.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Ballad"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Ballad</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <p class="ps-note">Real files from this pack. The pack is MIDI, so it plays any instrument you load. The sounds you hear are just the instruments we picked.</p>
-      </div>
-      <!-- packsounds:ionian:end -->
-    </div>
-    <div class="pinfo">
-      <p class="tag">Pure major. The sound of every anthem chorus ever written.</p>
-      <p class="desc">48 progressions in pure major, the brightest flavor in the case. Anthem choruses, singalong ballads, most of Pop history. Every loop lands the mode's signature color.</p>
-      <ul>
-          <li>48 progressions, every chord true to Ionian</li>
-          <li>DAW-searchable key tags on every file: type <code>KEY-Bminor</code> and only B minor shows up</li>
-          <li>All keys covered</li>
-          <li>Anthem-chorus energy on tap</li>
-      </ul>
-      <div class="actions">
-        <span class="dl buy" role="button" tabindex="0" data-cart-buy="ionian">Buy Ionian Mode 48 &middot; $5</span>
-        <span class="meta">48 .mid files &middot; works in every DAW</span>
-      </div>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="ionian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="ionian">Buy Now</span></div>
-    </div>
-  </section>
-
-  <section class="pack " id="dorian" style="--g1:#39e6d0;--g2:#4a90ff;">
-    <div class="phead">
-      <div class="kind">Modal Series</div>
-      <h2>DORIAN MODE 48</h2>
-    </div>
-    <div class="pmedia">
-      <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/dorian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/dorian_demo.mp4" type="video/mp4"></video></div>
-      <div class="vcap">Real progressions straight from the pack, playing on loop</div>
-      <!-- packsounds:dorian -->
-      <div class="psounds">
-        <div class="ps-h">Hear it</div>
-        <div class="mw" data-src="audio/packs/dorian_c01.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Deep House"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Deep House</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/dorian_d01.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Dorian Groove"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Dorian Groove</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/dorian_d07.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Rollin"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Rollin</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/dorian_d09.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Wanderer"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Wanderer</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/dorian_d10.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Night Drive"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Night Drive</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <p class="ps-note">Real files from this pack. The pack is MIDI, so it plays any instrument you load. The sounds you hear are just the instruments we picked.</p>
-      </div>
-      <!-- packsounds:dorian:end -->
-    </div>
-    <div class="pinfo">
-      <p class="tag">Minor with hope. Groovy, cool, never fully sad.</p>
-      <p class="desc">48 progressions in the mode of French House, classic Funk and moody Synth-Pop. Minor that grooves instead of mopes, with the raised sixth doing the magic.</p>
-      <ul>
-          <li>48 progressions, signature raised-6th color</li>
-          <li>DAW-searchable key tags on every file: type <code>KEY-Bminor</code> and only B minor shows up</li>
-          <li>All keys covered</li>
-          <li>The Funk and French House secret</li>
-      </ul>
-      <div class="actions">
-        <span class="dl buy" role="button" tabindex="0" data-cart-buy="dorian">Buy Dorian Mode 48 &middot; $5</span>
-        <span class="meta">48 .mid files &middot; works in every DAW</span>
-      </div>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="dorian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="dorian">Buy Now</span></div>
-    </div>
-  </section>
-
-  <section class="pack flip" id="phrygian" style="--g1:#ff3d5a;--g2:#8b0000;">
-    <div class="phead">
-      <div class="kind">Modal Series</div>
-      <h2>PHRYGIAN MODE 48</h2>
-    </div>
-    <div class="pmedia">
-      <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/phrygian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/phrygian_demo.mp4" type="video/mp4"></video></div>
-      <div class="vcap">Real progressions straight from the pack, playing on loop</div>
-      <!-- packsounds:phrygian -->
-      <div class="psounds">
-        <div class="ps-h">Hear it</div>
-        <div class="mw" data-src="audio/packs/phrygian_2.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Trance Dark"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Trance Dark</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/phrygian_3.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Riot"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Riot</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/phrygian_d02.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Dungeon"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Dungeon</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/phrygian_d03.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Techno Menace"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Techno Menace</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/phrygian_d04.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Spanish Fire"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Spanish Fire</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <p class="ps-note">Real files from this pack. The pack is MIDI, so it plays any instrument you load. The sounds you hear are just the instruments we picked.</p>
-      </div>
-      <!-- packsounds:phrygian:end -->
-    </div>
-    <div class="pinfo">
-      <p class="tag">Dark Spanish menace. Villain energy.</p>
-      <p class="desc">48 progressions with the flat-2 knife edge: dark Techno, Trap and Trance menace, Flamenco fire. The mode you reach for when a track needs to sound dangerous.</p>
-      <ul>
-          <li>48 progressions built on the flat-2 color</li>
-          <li>DAW-searchable key tags on every file: type <code>KEY-Bminor</code> and only B minor shows up</li>
-          <li>All keys covered</li>
-          <li>Techno, Trap and Cinematic tension</li>
-      </ul>
-      <div class="actions">
-        <span class="dl buy" role="button" tabindex="0" data-cart-buy="phrygian">Buy Phrygian Mode 48 &middot; $5</span>
-        <span class="meta">48 .mid files &middot; works in every DAW</span>
-      </div>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="phrygian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="phrygian">Buy Now</span></div>
-    </div>
-  </section>
-
-  <section class="pack " id="lydian" style="--g1:#c084fc;--g2:#7dd8ff;">
-    <div class="phead">
-      <div class="kind">Modal Series</div>
-      <h2>LYDIAN MODE 48</h2>
-    </div>
-    <div class="pmedia">
-      <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/lydian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/lydian_demo.mp4" type="video/mp4"></video></div>
-      <div class="vcap">Real progressions straight from the pack, playing on loop</div>
-      <!-- packsounds:lydian -->
-      <div class="psounds">
-        <div class="ps-h">Hear it</div>
-        <div class="mw" data-src="audio/packs/lydian_1.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Dreamstate"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Dreamstate</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/lydian_2.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Stargaze"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Stargaze</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/lydian_3.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Melodic House"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Melodic House</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/lydian_d01.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Aurora"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Aurora</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/lydian_d02.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Bohmer Drift"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Bohmer Drift</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/lydian_d03.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Floating"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Floating</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/lydian_d04.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Glimmer"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Glimmer</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/lydian_d05.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Halo Lift"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Halo Lift</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <p class="ps-note">Real files from this pack. The pack is MIDI, so it plays any instrument you load. The sounds you hear are just the instruments we picked.</p>
-      </div>
-      <!-- packsounds:lydian:end -->
-    </div>
-    <div class="pinfo">
-      <p class="tag">Floating, dreamlike major. The Melodic House secret weapon.</p>
-      <p class="desc">48 progressions that float: Melodic House territory, film scores, that raised-4 shimmer that makes a chord sound like it's levitating.</p>
-      <ul>
-          <li>48 progressions with the raised-4 shimmer</li>
-          <li>DAW-searchable key tags on every file: type <code>KEY-Bminor</code> and only B minor shows up</li>
-          <li>All keys covered</li>
-          <li>Melodic House and score writers, feast</li>
-      </ul>
-      <div class="actions">
-        <span class="dl buy" role="button" tabindex="0" data-cart-buy="lydian">Buy Lydian Mode 48 &middot; $5</span>
-        <span class="meta">48 .mid files &middot; works in every DAW</span>
-      </div>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="lydian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="lydian">Buy Now</span></div>
-    </div>
-  </section>
-
-  <section class="pack flip" id="mixolydian" style="--g1:#ff8c42;--g2:#ffd84a;">
-    <div class="phead">
-      <div class="kind">Modal Series</div>
-      <h2>MIXOLYDIAN MODE 48</h2>
-    </div>
-    <div class="pmedia">
-      <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/mixolydian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/mixolydian_demo.mp4" type="video/mp4"></video></div>
-      <div class="vcap">Real progressions straight from the pack, playing on loop</div>
-      <!-- packsounds:mixolydian -->
-      <div class="psounds">
-        <div class="ps-h">Hear it</div>
-        <div class="mw" data-src="audio/packs/mixolydian_2.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Groove Machine"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Groove Machine</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/mixolydian_d09.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Sweet Home"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Sweet Home</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/mixolydian_d10.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Sunset Strip in D"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Sunset Strip in D</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/mixolydian_e09.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Sunset Strip in G"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Sunset Strip in G</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <p class="ps-note">Real files from this pack. The pack is MIDI, so it plays any instrument you load. The sounds you hear are just the instruments we picked.</p>
-      </div>
-      <!-- packsounds:mixolydian:end -->
-    </div>
-    <div class="pinfo">
-      <p class="tag">Major with a rebel flat seven. Rock, Funk and festival gold.</p>
-      <p class="desc">48 progressions in the mode of Southern Rock, Stadium Pop and radio swagger. Major that swaggers, powered by the flat-7.</p>
-      <ul>
-          <li>48 progressions on the flat-7 swagger</li>
-          <li>DAW-searchable key tags on every file: type <code>KEY-Bminor</code> and only B minor shows up</li>
-          <li>All keys covered</li>
-          <li>Rock, Funk, festival anthems</li>
-      </ul>
-      <div class="actions">
-        <span class="dl buy" role="button" tabindex="0" data-cart-buy="mixolydian">Buy Mixolydian Mode 48 &middot; $5</span>
-        <span class="meta">48 .mid files &middot; works in every DAW</span>
-      </div>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="mixolydian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="mixolydian">Buy Now</span></div>
-    </div>
-  </section>
-
-  <section class="pack " id="aeolian" style="--g1:#7b8cff;--g2:#3d4a8f;">
-    <div class="phead">
-      <div class="kind">Modal Series</div>
-      <h2>AEOLIAN MODE 48</h2>
-    </div>
-    <div class="pmedia">
-      <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/aeolian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/aeolian_demo.mp4" type="video/mp4"></video></div>
-      <div class="vcap">Real progressions straight from the pack, playing on loop</div>
-      <!-- packsounds:aeolian -->
-      <div class="psounds">
-        <div class="ps-h">Hear it</div>
-        <div class="mw" data-src="audio/packs/aeolian_d01.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Cinematic in C"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Cinematic in C</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/aeolian_d03.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Farewell"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Farewell</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/aeolian_d04.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Heartache"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Heartache</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/aeolian_d05.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Longing"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Longing</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/aeolian_d07.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Rise Dark"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Rise Dark</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/aeolian_d09.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Trap Soul"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Trap Soul</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/aeolian_d10.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Cinematic in E"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Cinematic in E</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <p class="ps-note">Real files from this pack. The pack is MIDI, so it plays any instrument you load. The sounds you hear are just the instruments we picked.</p>
-      </div>
-      <!-- packsounds:aeolian:end -->
-    </div>
-    <div class="pinfo">
-      <p class="tag">Natural minor. The emotional workhorse of modern music.</p>
-      <p class="desc">48 progressions in natural minor: Hip-Hop anthems, tearjerker ballads, every sad banger ever. The workhorse, done right.</p>
-      <ul>
-          <li>48 progressions of pure natural minor</li>
-          <li>DAW-searchable key tags on every file: type <code>KEY-Bminor</code> and only B minor shows up</li>
-          <li>All keys covered</li>
-          <li>The emotional backbone of modern music</li>
-      </ul>
-      <div class="actions">
-        <span class="dl buy" role="button" tabindex="0" data-cart-buy="aeolian">Buy Aeolian Mode 48 &middot; $5</span>
-        <span class="meta">48 .mid files &middot; works in every DAW</span>
-      </div>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="aeolian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="aeolian">Buy Now</span></div>
-    </div>
-  </section>
-
-  <section class="pack flip" id="locrian" style="--g1:#e8e8f0;--g2:#6b21a8;">
-    <div class="phead">
-      <div class="kind">Modal Series</div>
-      <h2>LOCRIAN MODE 48</h2>
-    </div>
-    <div class="pmedia">
-      <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/locrian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/locrian_demo.mp4" type="video/mp4"></video></div>
-      <div class="vcap">Real progressions straight from the pack, playing on loop</div>
-      <!-- packsounds:locrian -->
-      <div class="psounds">
-        <div class="ps-h">Hear it</div>
-        <div class="mw" data-src="audio/packs/locrian_2.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Eclipse"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Eclipse</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/locrian_3.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Unstable"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Unstable</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/locrian_c04.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Tension"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Tension</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <p class="ps-note">Real files from this pack. The pack is MIDI, so it plays any instrument you load. The sounds you hear are just the instruments we picked.</p>
-      </div>
-      <!-- packsounds:locrian:end -->
-    </div>
-    <div class="pinfo">
-      <p class="tag">The forbidden mode. Almost nobody writes in it. We did.</p>
-      <p class="desc">48 progressions in the mode theory teachers warn you about. Unstable, unresolved, unforgettable.</p>
-      <ul>
-          <li>48 progressions taming the diminished tonic</li>
-          <li>DAW-searchable key tags on every file: type <code>KEY-Bminor</code> and only B minor shows up</li>
-          <li>All keys covered</li>
-      </ul>
-      <div class="actions">
-        <span class="dl buy" role="button" tabindex="0" data-cart-buy="locrian">Buy Locrian Mode 48 &middot; $5</span>
-        <span class="meta">48 .mid files &middot; works in every DAW</span>
-      </div>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="locrian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="locrian">Buy Now</span></div>
-    </div>
-  </section>
-
-  <section class="pack " id="allmodes" style="--g1:#ff3d5a;--g2:#39e6d0;">
+  <!-- modesfold:3 --><section class="pack wide" id="allmodes" style="--g1:#ff3d5a;--g2:#39e6d0;">
     <div class="phead">
       <div class="kind">Modal Series Bundle</div>
       <h2>ALL 7 MODES 336</h2>
@@ -585,19 +369,6 @@
     <div class="pmedia">
       <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/allmodes_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/allmodes_demo.mp4" type="video/mp4"></video></div>
       <div class="vcap">Real progressions straight from the pack, playing on loop</div>
-      <!-- packsounds:allmodes -->
-      <div class="psounds">
-        <div class="ps-h">Hear it</div>
-        <div class="mw" data-src="audio/packs/allmodes_ionian.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Ionian"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Ionian <span>&middot; Dreamers</span></div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/allmodes_dorian.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Dorian"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Dorian <span>&middot; Wanderer</span></div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/allmodes_phrygian.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Phrygian"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Phrygian <span>&middot; Dungeon</span></div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/allmodes_lydian.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Lydian"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Lydian <span>&middot; Dreamstate</span></div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/allmodes_mixolydian.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Mixolydian"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Mixolydian <span>&middot; Sweet Home</span></div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/allmodes_aeolian.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Aeolian"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Aeolian <span>&middot; Cinematic</span></div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <div class="mw" data-src="audio/packs/allmodes_locrian.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Locrian"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Locrian <span>&middot; Eclipse</span></div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
-        <p class="ps-note">One real file from each mode pack shown. The pack is MIDI, so it plays any instrument you load.</p>
-      </div>
-      <!-- packsounds:allmodes:end -->
     </div>
     <div class="pinfo">
       <p class="tag">The complete modal toolkit.</p>
@@ -614,8 +385,101 @@
       </div>
       <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="allmodes">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="allmodes">Buy Now</span></div>
     </div>
+      <div class="modesin">
+      <div class="mi-h">What&#39;s inside · all 7 modes</div>
+      <p class="mi-intro">Most producers write in major or minor and stop there. Modes are the secret flavors running through records you already love. 48 progressions per mode, every chord true to the mode, the signature color chord in every loop. Melodic House floats in Lydian. French House grooves in Dorian. Now you.</p>
+      <div class="mi-grid b">
+      <div class="mi-panel dark" data-mode="ionian" id="ionian" style="--g1:#c8ff4a;--g2:#22e5ff;">
+        <h3>IONIAN <em>48 progressions</em></h3>
+        <p class="mi-tag">Pure major. The sound of every anthem chorus ever written.</p>
+        <p class="mi-songs">anthem choruses · singalong ballads · most of pop history</p>
+        <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/ionian_poster.jpg?v=2"><source src="https://video.sebastianmacan.com/img/video/midi/ionian_demo.mp4?v=2" type="video/mp4"></video></div>
+        <div class="psounds"><div class="ps-h">Hear it</div>
+        <div class="mw" data-src="audio/packs/ionian_c02.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Dreamers"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Dreamers</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/ionian_c03.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Sunday"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Sunday</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/ionian_c05.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Ballad"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Ballad</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        </div>
+      </div><div class="mi-panel dark" data-mode="dorian" id="dorian" style="--g1:#39e6d0;--g2:#4a90ff;">
+        <h3>DORIAN <em>48 progressions</em></h3>
+        <p class="mi-tag">Minor with hope. Groovy, cool, never fully sad.</p>
+        <p class="mi-songs">French house · classic funk · moody synth-pop</p>
+        <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/dorian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/dorian_demo.mp4" type="video/mp4"></video></div>
+        <div class="psounds"><div class="ps-h">Hear it</div>
+        <div class="mw" data-src="audio/packs/dorian_c01.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Deep House"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Deep House</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/dorian_d01.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Dorian Groove"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Dorian Groove</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/dorian_d07.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Rollin"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Rollin</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/dorian_d09.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Wanderer"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Wanderer</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/dorian_d10.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Night Drive"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Night Drive</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        </div>
+      </div><div class="mi-panel" data-mode="phrygian" id="phrygian" style="--g1:#ff3d5a;--g2:#8b0000;">
+        <h3>PHRYGIAN <em>48 progressions</em></h3>
+        <p class="mi-tag">Dark Spanish menace. Techno, Trap and Trance villain energy.</p>
+        <p class="mi-songs">dark trap · flamenco · dark techno</p>
+        <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/phrygian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/phrygian_demo.mp4" type="video/mp4"></video></div>
+        <div class="psounds"><div class="ps-h">Hear it</div>
+        <div class="mw" data-src="audio/packs/phrygian_2.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Trance Dark"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Trance Dark</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/phrygian_3.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Riot"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Riot</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/phrygian_d02.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Dungeon"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Dungeon</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/phrygian_d03.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Techno Menace"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Techno Menace</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/phrygian_d04.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Spanish Fire"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Spanish Fire</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        </div>
+      </div><div class="mi-panel dark" data-mode="lydian" id="lydian" style="--g1:#c084fc;--g2:#7dd8ff;">
+        <h3>LYDIAN <em>48 progressions</em></h3>
+        <p class="mi-tag">Floating, dreamlike major. The Melodic House secret weapon.</p>
+        <p class="mi-songs">melodic house · film scores · dreamy TV themes</p>
+        <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/lydian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/lydian_demo.mp4" type="video/mp4"></video></div>
+        <div class="psounds"><div class="ps-h">Hear it</div>
+        <div class="mw" data-src="audio/packs/lydian_1.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Dreamstate"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Dreamstate</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/lydian_2.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Stargaze"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Stargaze</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/lydian_3.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Melodic House"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Melodic House</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/lydian_d01.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Aurora"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Aurora</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/lydian_d02.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Bohmer Drift"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Bohmer Drift</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/lydian_d03.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Floating"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Floating</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/lydian_d04.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Glimmer"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Glimmer</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/lydian_d05.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Halo Lift"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Halo Lift</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        </div>
+      </div><div class="mi-panel dark" data-mode="mixolydian" id="mixolydian" style="--g1:#ff8c42;--g2:#ffd84a;">
+        <h3>MIXOLYDIAN <em>48 progressions</em></h3>
+        <p class="mi-tag">Major with a rebel flat seven. Rock, Funk and festival gold.</p>
+        <p class="mi-songs">southern rock · stadium pop · radio swagger</p>
+        <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/mixolydian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/mixolydian_demo.mp4" type="video/mp4"></video></div>
+        <div class="psounds"><div class="ps-h">Hear it</div>
+        <div class="mw" data-src="audio/packs/mixolydian_2.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Groove Machine"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Groove Machine</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/mixolydian_d09.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Sweet Home"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Sweet Home</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/mixolydian_d10.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Sunset Strip in D"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Sunset Strip in D</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/mixolydian_e09.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Sunset Strip in G"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Sunset Strip in G</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        </div>
+      </div><div class="mi-panel" data-mode="aeolian" id="aeolian" style="--g1:#7b8cff;--g2:#3d4a8f;">
+        <h3>AEOLIAN <em>48 progressions</em></h3>
+        <p class="mi-tag">Natural minor. The emotional workhorse of modern music.</p>
+        <p class="mi-songs">hip-hop anthems · tearjerker ballads · every sad banger</p>
+        <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/aeolian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/aeolian_demo.mp4" type="video/mp4"></video></div>
+        <div class="psounds"><div class="ps-h">Hear it</div>
+        <div class="mw" data-src="audio/packs/aeolian_d01.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Cinematic in C"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Cinematic in C</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/aeolian_d03.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Farewell"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Farewell</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/aeolian_d04.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Heartache"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Heartache</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/aeolian_d05.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Longing"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Longing</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/aeolian_d07.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Rise Dark"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Rise Dark</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/aeolian_d09.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Trap Soul"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Trap Soul</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/aeolian_d10.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Cinematic in E"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Cinematic in E</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        </div>
+      </div><div class="mi-panel dark" data-mode="locrian" id="locrian" style="--g1:#e8e8f0;--g2:#6b21a8;">
+        <h3>LOCRIAN <em>48 progressions</em></h3>
+        <p class="mi-tag">The forbidden mode. So unstable almost nobody writes in it. We did.</p>
+        <p class="mi-songs">industrial menace · progressive rock experiments</p>
+        <div class="vslot live"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/locrian_poster.jpg"><source src="https://video.sebastianmacan.com/img/video/midi/locrian_demo.mp4" type="video/mp4"></video></div>
+        <div class="psounds"><div class="ps-h">Hear it</div>
+        <div class="mw" data-src="audio/packs/locrian_2.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Eclipse"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Eclipse</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/locrian_3.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Unstable"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Unstable</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        <div class="mw" data-src="audio/packs/locrian_c04.m4a?v=20"><span class="mw-play" role="button" tabindex="0" aria-label="Play Tension"><svg class="p" viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg><svg class="s" viewBox="0 0 16 16"><path d="M3 2h4v12H3zM9 2h4v12H9z"/></svg></span><div class="mw-body"><div class="mw-title">Tension</div><div class="mw-bar"><i></i></div></div><span class="mw-time">0:00</span></div>
+        </div>
+      </div>
+      <div class="mi-buy"><h3>ALL 7 MODES 336</h3><p>All 7 mode packs in one zip. 336 progressions, every key.</p>
+        <span class="dl buy" role="button" tabindex="0" data-cart-buy="allmodes" style="--g1:#ff3d5a;--g2:#39e6d0;">Buy All 7 Modes &middot; $12</span></div>
+      </div>
+    </div>
   </section>
-
+<!-- modesfold:3:end -->
   <div class="megabar">
     <h2>WANT EVERY MIDI PACK?</h2>
     <p>The MIDI Mega Basket packs Hitmaker Chords, Tears, Club and Soul plus all 7 mode packs into one download. 4796 progressions in all.</p>
@@ -636,5 +500,22 @@
 <script src="/js/back.js?v=6" defer></script>
 <script src="js/madewith.js?v=r1118"></script>
 <script src="/js/count.js?v=3" defer></script>
-</body>
+<!-- modesfold:4 --><script>(function(){
+  function stopAll(w){w.querySelectorAll('.mw.on .mw-play').forEach(function(b){b.click();});}
+  document.querySelectorAll('.mi-tabs span').forEach(function(t){t.addEventListener('click',function(){
+    var w=t.closest('.modesin');stopAll(w);w.querySelectorAll('.mi-tabs span,.mi-panel').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-mode')===t.getAttribute('data-mode'));});});});
+  document.querySelectorAll('.mi-morebtn').forEach(function(b){b.addEventListener('click',function(){
+    var o=b.closest('.mi-panel').classList.toggle('open');b.textContent=o?'Show less':'+ '+b.getAttribute('data-n')+' more';});});
+  var g=document.querySelector('.mi-grid.d'),dr=g&&g.querySelector('.mi-drawer'),cur='ionian';
+  function place(){var c=g.querySelector('.mi-panel[data-mode="'+cur+'"]'),last=c;
+    g.querySelectorAll('.mi-panel,.mi-buy').forEach(function(x){if(x.offsetTop===c.offsetTop)last=x;});
+    if(last.nextElementSibling!==dr)last.insertAdjacentElement('afterend',dr);}
+  function pick(m){cur=m;stopAll(g);g.querySelectorAll('.mi-panel,.mi-set').forEach(function(x){x.classList.toggle('on',x.getAttribute('data-mode')===m);});place();}
+  if(g){g.querySelectorAll('.mi-panel').forEach(function(c){c.addEventListener('click',function(){pick(c.getAttribute('data-mode'));});});
+    place();window.addEventListener('resize',place);}
+  var h=location.hash.slice(1),q=new URLSearchParams(location.search).get('mode')||h,t=document.querySelector('.mi-tabs span[data-mode="'+q+'"]');
+  if(t){t.click();} if(g&&g.querySelector('.mi-panel[data-mode="'+q+'"]')){pick(q);}
+  var p=document.querySelector('.mi-panel[data-mode="'+h+'"]'); if(p){(p.offsetParent?p:document.getElementById('allmodes')).scrollIntoView();}
+})();</script>
+<!-- modesfold:4:end --></body>
 </html>

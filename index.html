@@ -320,7 +320,10 @@
   .candystage .toy { left:-3%; width:26%; bottom:1%; z-index:4; transform-origin:50% 100%; animation:toyrock 3.2s ease-in-out infinite; filter:drop-shadow(0 6px 10px rgba(0,0,0,.3)); }
   .candystage .balloon { right:-7%; width:24%; bottom:46%; z-index:4; transform-origin:50% 100%; animation:balloonsway 4.5s ease-in-out infinite; filter:drop-shadow(0 8px 14px rgba(0,0,0,.28)); }
   @media (prefers-reduced-motion:reduce) { .candystage .candy, .candystage .toy, .candystage .balloon { animation:none; } }
-</style>
+/* modesfold:1 */
+  .modechips { display:flex; flex-wrap:wrap; gap:6px; margin:-4px 0 14px; position:relative; }
+  .modechips span { font-size:11px; font-weight:800; letter-spacing:.04em; padding:4px 10px; border-radius:999px; border:1px solid var(--c); color:var(--c); }
+/* modesfold:1:end */</style>
 <style id="spacecss">
   :root { --space:0; }
   body { position:relative; }
@@ -489,7 +492,7 @@
 <div class="wrap">
   <header>
     <div class="logo">SEBASTIAN<span>MACAN</span></div>
-    <nav><a href="#effects">Effects</a><a href="#instruments">Instruments</a><a href="#studio">Studio</a><a href="#midi">MIDI</a><a href="#modes">Modes</a><a href="#featured">Featured</a><a href="#bundles">Baskets</a><a href="#free">Free</a><a class="libnav" href="https://dl.sebastianmacan.com/library">Library</a></nav>
+    <nav><a href="#effects">Effects</a><a href="#instruments">Instruments</a><a href="#studio">Studio</a><a href="#midi">MIDI</a><!-- modesfold:2 --><!-- modesfold:2:end --><a href="#featured">Featured</a><a href="#bundles">Baskets</a><a href="#free">Free</a><a class="libnav" href="https://dl.sebastianmacan.com/library">Library</a></nav>
   </header>
 
   <section class="hero">
@@ -955,86 +958,21 @@
       <a class="more" href="midi-packs.html#soulchords">See what&#39;s inside &rarr;</a>
       <div class="meta">240 .mid files · works in every DAW</div>
     </div>
-  </div>
-
-  <div class="sect-title" id="modes">Mode Packs · The Modal Series</div>
-  <p style="color:var(--dim);font-size:14px;max-width:720px;margin-top:6px;">Most producers write in major or minor and stop there. Modes are the secret flavors running through records you already love. 48 progressions per mode, every chord true to the mode, the signature color chord in every loop. Melodic House floats in Lydian. French House grooves in Dorian. Now you.</p>
-  <div class="modegrid">
-    <div class="modecard ionian">
-      <a class="cardlink" href="midi-packs.html#ionian" aria-label="Ionian pack details"></a>
-      <h3>IONIAN</h3>
-      <div class="vibe">Pure major. The sound of every anthem chorus ever written.</div>
-      <div class="songs">anthem choruses · singalong ballads · most of pop history</div>
-      <div class="modeshot"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/ionian_poster.jpg?v=2"><source src="https://video.sebastianmacan.com/img/video/midi/ionian_demo.mp4?v=2" type="video/mp4"></video></div>
-      <span class="dl buy" style="background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 6px 22px var(--shadow);" role="button" tabindex="0" data-cart-buy="ionian">Buy Ionian &middot; $5</span>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="ionian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="ionian">Buy Now</span></div>
-    </div>
-    <div class="modecard dorian">
-      <a class="cardlink" href="midi-packs.html#dorian" aria-label="Dorian pack details"></a>
-      <h3>DORIAN</h3>
-      <div class="vibe">Minor with hope. Groovy, cool, never fully sad.</div>
-      <div class="songs">French house · classic funk · moody synth-pop</div>
-      <div class="modeshot"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/dorian_poster.jpg?v=1"><source src="https://video.sebastianmacan.com/img/video/midi/dorian_demo.mp4?v=1" type="video/mp4"></video></div>
-      <span class="dl buy" style="background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 6px 22px var(--shadow);" role="button" tabindex="0" data-cart-buy="dorian">Buy Dorian &middot; $5</span>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="dorian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="dorian">Buy Now</span></div>
-    </div>
-    <div class="modecard phrygian">
-      <a class="cardlink" href="midi-packs.html#phrygian" aria-label="Phrygian pack details"></a>
-      <h3>PHRYGIAN</h3>
-      <div class="vibe">Dark Spanish menace. Techno, Trap and Trance villain energy.</div>
-      <div class="songs">dark trap · flamenco · dark techno</div>
-      <div class="modeshot"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/phrygian_poster.jpg?v=1"><source src="https://video.sebastianmacan.com/img/video/midi/phrygian_demo.mp4?v=1" type="video/mp4"></video></div>
-      <span class="dl buy" style="background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 6px 22px var(--shadow);" role="button" tabindex="0" data-cart-buy="phrygian">Buy Phrygian &middot; $5</span>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="phrygian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="phrygian">Buy Now</span></div>
-    </div>
-    <div class="modecard lydian">
-      <a class="cardlink" href="midi-packs.html#lydian" aria-label="Lydian pack details"></a>
-      <h3>LYDIAN</h3>
-      <div class="vibe">Floating, dreamlike major. The Melodic House secret weapon.</div>
-      <div class="songs">melodic house · film scores · dreamy TV themes</div>
-      <div class="modeshot"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/lydian_poster.jpg?v=1"><source src="https://video.sebastianmacan.com/img/video/midi/lydian_demo.mp4?v=1" type="video/mp4"></video></div>
-      <span class="dl buy" style="background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 6px 22px var(--shadow);" role="button" tabindex="0" data-cart-buy="lydian">Buy Lydian &middot; $5</span>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="lydian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="lydian">Buy Now</span></div>
-    </div>
-    <div class="modecard mixolydian">
-      <a class="cardlink" href="midi-packs.html#mixolydian" aria-label="Mixolydian pack details"></a>
-      <h3>MIXOLYDIAN</h3>
-      <div class="vibe">Major with a rebel flat seven. Rock, Funk and festival gold.</div>
-      <div class="songs">southern rock · stadium pop · radio swagger</div>
-      <div class="modeshot"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/mixolydian_poster.jpg?v=1"><source src="https://video.sebastianmacan.com/img/video/midi/mixolydian_demo.mp4?v=1" type="video/mp4"></video></div>
-      <span class="dl buy" style="background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 6px 22px var(--shadow);" role="button" tabindex="0" data-cart-buy="mixolydian">Buy Mixolydian &middot; $5</span>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="mixolydian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="mixolydian">Buy Now</span></div>
-    </div>
-    <div class="modecard aeolian">
-      <a class="cardlink" href="midi-packs.html#aeolian" aria-label="Aeolian pack details"></a>
-      <h3>AEOLIAN</h3>
-      <div class="vibe">Natural minor. The emotional workhorse of modern music.</div>
-      <div class="songs">hip-hop anthems · tearjerker ballads · every sad banger</div>
-      <div class="modeshot"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/aeolian_poster.jpg?v=1"><source src="https://video.sebastianmacan.com/img/video/midi/aeolian_demo.mp4?v=1" type="video/mp4"></video></div>
-      <span class="dl buy" style="background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 6px 22px var(--shadow);" role="button" tabindex="0" data-cart-buy="aeolian">Buy Aeolian &middot; $5</span>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="aeolian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="aeolian">Buy Now</span></div>
-    </div>
-    <div class="modecard locrian">
-      <a class="cardlink" href="midi-packs.html#locrian" aria-label="Locrian pack details"></a>
-      <h3>LOCRIAN</h3>
-      <div class="vibe">The forbidden mode. So unstable almost nobody writes in it. We did.</div>
-      <div class="songs">industrial menace · progressive rock experiments</div>
-      <div class="modeshot"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/locrian_poster.jpg?v=1"><source src="https://video.sebastianmacan.com/img/video/midi/locrian_demo.mp4?v=1" type="video/mp4"></video></div>
-      <span class="dl buy" style="background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 6px 22px var(--shadow);" role="button" tabindex="0" data-cart-buy="locrian">Buy Locrian &middot; $5</span>
-      <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="locrian">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="locrian">Buy Now</span></div>
-    </div>
-    <div class="modecard allmodes">
-      <a class="cardlink" href="midi-packs.html#allmodes" aria-label="All modes bundle details"></a>
-      <h3>ALL 7 MODES</h3>
-      <div class="vibe">The complete modal toolkit. 336 progressions.</div>
-      <div class="songs">Every mode · every key · one download</div>
-      <div class="modeshot"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/allmodes_poster.jpg?v=1"><source src="https://video.sebastianmacan.com/img/video/midi/allmodes_demo.mp4?v=1" type="video/mp4"></video></div>
-      <span class="dl buy" style="background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 6px 22px var(--shadow);" role="button" tabindex="0" data-cart-buy="allmodes">Buy All 7 Modes &middot; $12</span>
+<!-- modesfold:3 -->    <div class="card allmodes">
+      <div class="kind">MIDI Mode Pack Series</div>
+      <h2>ALL 7 MODES</h2>
+      <p class="tag">336 progressions. The secret flavors.</p>
+      <p class="desc">Most producers write in major or minor and stop there. All 7 mode packs in one download, 48 progressions per mode, every chord true to the mode.</p>
+      <div class="modechips"><span style="--c:#c8ff4a">Ionian</span><span style="--c:#39e6d0">Dorian</span><span style="--c:#ff3d5a">Phrygian</span><span style="--c:#c084fc">Lydian</span><span style="--c:#ff8c42">Mixolydian</span><span style="--c:#7b8cff">Aeolian</span><span style="--c:#e8e8f0">Locrian</span></div>
+      <div class="shot"><video autoplay muted loop playsinline preload="metadata" poster="https://video.sebastianmacan.com/img/video/midi/allmodes_poster.jpg?v=1"><source src="https://video.sebastianmacan.com/img/video/midi/allmodes_demo.mp4?v=1" type="video/mp4"></video></div>
+      <span class="dl buy" role="button" tabindex="0" data-cart-buy="allmodes">Buy All 7 Modes &middot; $12</span>
       <div class="cartrow"><span class="cartbtn add" role="button" tabindex="0" data-cart-add="allmodes">Add to Cart</span><span class="cartbtn buy" role="button" tabindex="0" data-cart-buy="allmodes">Buy Now</span></div>
+      <a class="more" href="midi-packs.html#allmodes">See what&#39;s inside &rarr;</a>
+      <div class="meta">336 .mid files · works in every DAW</div>
     </div>
-  </div>
+<!-- modesfold:3:end -->  </div>
 
-  <div class="sect-title" id="featured">Featured · Limited Time</div>
+<!-- modesfold:4 --><!-- modesfold:4:end -->  <div class="sect-title" id="featured">Featured · Limited Time</div>
   <div class="featbanner gremlinad" id="gremlinad" data-goto="basket-gremlin.html" data-warp="basket-gremlin.html">
     <div class="stage" aria-hidden="true"><video class="vwide" autoplay muted loop playsinline preload="metadata" poster="img/gremlinad/banner_wide.jpg?v=3"><source src="https://video.sebastianmacan.com/img/video/gremlin_banner_wide.mp4?v=3" type="video/mp4"></video><video class="vtall" autoplay muted loop playsinline preload="metadata" poster="img/gremlinad/banner_tall.jpg?v=6"><source src="https://video.sebastianmacan.com/img/video/gremlin_banner_tall.mp4?v=6" type="video/mp4"></video></div>
     <span class="pill">CLICK</span>
